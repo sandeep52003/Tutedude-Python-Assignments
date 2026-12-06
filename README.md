@@ -269,11 +269,9 @@ python client.py  # Then start client
 - socket, threading, tkinter (all built-in)
 
 ## 👤 Author
-Himanshu Arya
+Sandeep Y G
 
 ## 📄 License
 This repository is for educational purposes as part of the TuteDude Python course.
 
 ---
-
-*Last Updated: February 2026*
