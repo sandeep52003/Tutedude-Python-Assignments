@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![Assignments](https://img.shields.io/badge/Assignments-16-green.svg)
-![Status](https://img.shields.io/badge/Status-Complete-success.svg)
+![Status](https://img.shields.io/badge/Status-inprocess-success.svg)
 
 This repository contains all my assignment solutions from the TuteDude Python Programming course.
 
