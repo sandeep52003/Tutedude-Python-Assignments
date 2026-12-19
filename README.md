@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![Assignments](https://img.shields.io/badge/Assignments-16-green.svg)
-![Status](https://img.shields.io/badge/Status-inprocess-success.svg)
+![Repository](https://img.shields.io/badge/Type-learning%20assignments-2563EB.svg)
 
 This repository contains all my assignment solutions from the TuteDude Python Programming course.
 
@@ -168,7 +168,7 @@ Tutedude-Python-Assignments/
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/HimanshuAryaa/Tutedude-Python-Assignments.git
+git clone https://github.com/sandeep52003/Tutedude-Python-Assignments.git
 cd Tutedude-Python-Assignments
 ```
 
